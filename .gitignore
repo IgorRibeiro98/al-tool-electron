@@ -1,0 +1,43 @@
+# Dependencias
+node_modules/
+.pnp/
+.pnp.js
+
+# Saidas de build / distribuicao
+dist/
+build/
+out/
+release/
+*.asar
+
+# Caches e temporarios
+.npm/
+.yarn/
+.cache/
+.eslintcache
+
+# Logs
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+*.log
+
+# Test coverage
+coverage/
+
+# Configuracoes locais / IDE
+.vscode/
+.idea/
+
+# Ambiente
+.env*
+!.env.example
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Arquivos diversos
+*.swp
+*.swo
